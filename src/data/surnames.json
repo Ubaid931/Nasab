@@ -1,0 +1,352 @@
+[
+  {
+    "id": "dar",
+    "name": "Dar",
+    "aliases": ["Dhar", "Darr", "Daar", "Dhar-Dar"],
+    "meaning": "Historically linked to 'Dhar', meaning stream, mountain ridge, or steadfast pillar of a lineage; in Koshur usage it denotes both highland roots and enduring family stature.",
+    "lineage": "Landed & Administrative Lineage",
+    "districts": ["Srinagar", "Budgam", "Baramulla", "Anantnag"],
+    "historicalNote": "One of the oldest and most widespread krams of Kashmir, shared across Muslim and Pandit traditions. Medieval chronicles such as the Rajatarangini and later court records note Dar families holding key revenue and civic responsibilities.",
+    "category": "Administrative"
+  },
+  {
+    "id": "bhat",
+    "name": "Bhat",
+    "aliases": ["Butt", "Bhatt", "Bhatta", "Bhatti"],
+    "meaning": "Derived from the Sanskrit 'Bhatta', signifying a learned scholar, teacher, or man of letters esteemed in village and courtly councils.",
+    "lineage": "Scholarly & Literary Kram",
+    "districts": ["Srinagar", "Anantnag", "Pulwama", "Kulgam"],
+    "historicalNote": "Historically rooted in Kashmir's vibrant scholarly tradition, the Bhat name evolved into one of the valley's most prominent shared surnames. Over centuries, Bhat households contributed poets, jurists, educators, and artisans across urban mohallas and rural estates.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "wani",
+    "name": "Wani",
+    "aliases": ["Vani", "Wanee", "Wanie", "Bani"],
+    "meaning": "Associated with the Sanskrit 'Vanika' (merchant or trader), denoting keepers of commerce, grain stores, and caravan exchange.",
+    "lineage": "Mercantile & Trade Guild",
+    "districts": ["Srinagar", "Shopian", "Pulwama", "Anantnag"],
+    "historicalNote": "Traditionally connected with Kashmiri bazaars and overland trade routes linking the valley to Central Asia and Punjab. Wani families built enduring reputations in saffron, shawl, grain, and dry-fruit commerce.",
+    "category": "Craft & Trade"
+  },
+  {
+    "id": "mir",
+    "name": "Mir",
+    "aliases": ["Meer", "Miir", "Mirs"],
+    "meaning": "From the Persian title 'Mir' (shortened from Amir), meaning chief, leader, commander, or person of noble counsel.",
+    "lineage": "Chieftain & Courtly Title",
+    "districts": ["Srinagar", "Baramulla", "Kupwara", "Ganderbal"],
+    "historicalNote": "Often conferred on respected elders, administrators, and descendants of Sufi and Central Asian lineages who settled in Kashmir from the 14th century onward. Mir households are found across both urban heritage quarters and scenic north-valley towns.",
+    "category": "Administrative"
+  },
+  {
+    "id": "lone",
+    "name": "Lone",
+    "aliases": ["Lon", "Loon", "Loney", "Loona"],
+    "meaning": "Traced in oral tradition to 'Lavana' (salt) or ancient highland clans, reflecting ties to essential trade and resilient agrarian settlements.",
+    "lineage": "Agrarian & Frontier Clan",
+    "districts": ["Bandipora", "Kupwara", "Baramulla", "Ganderbal"],
+    "historicalNote": "Among the historic indigenous clans mentioned in Kalhana's Rajatarangini as Lavanyas, Lone families have deep roots in northern Kashmir. They are remembered in folk histories for independence, stewardship of orchards and fields, and strong village solidarity.",
+    "category": "Tribal & Regional"
+  },
+  {
+    "id": "shah",
+    "name": "Shah",
+    "aliases": ["Shaha", "Syed-Shah", "Shahs"],
+    "meaning": "A Persian honorific meaning sovereign, elder, or spiritual guide, widely carried in Kashmir by revered Syed and scholarly lineages.",
+    "lineage": "Spiritual & Syed Lineage",
+    "districts": ["Srinagar", "Anantnag", "Baramulla", "Budgam"],
+    "historicalNote": "In Kashmiri usage, Shah frequently denotes spiritual authority rather than political rule, honoring Sufi saints and teachers who shaped the valley's syncretic ethos. Many historic shrines and khanqahs remain linked with Shah families.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "rather",
+    "name": "Rather",
+    "aliases": ["Rathar", "Rathir", "Rathore", "Raether"],
+    "meaning": "Often linked in folk etymology to 'Rath' (chariot or steadiness) or guardian roles along historic valley routes and agricultural estates.",
+    "lineage": "Agrarian & Landholding Clan",
+    "districts": ["Budgam", "Pulwama", "Baramulla", "Kulgam"],
+    "historicalNote": "A quintessential Kashmiri kram deeply woven into the valley's farming belts and apple-growing karewas. Rather families have traditionally stewarded paddy lands and orchards, forming the backbone of several historic villages.",
+    "category": "Agrarian & Land"
+  },
+  {
+    "id": "sofi",
+    "name": "Sofi",
+    "aliases": ["Sufi", "Soofi", "Soofie", "Safee"],
+    "meaning": "From 'Sufi', recalling mystics, seekers of wisdom, and early practitioners associated with wool ('suf') and contemplative humility.",
+    "lineage": "Mystical & Artisanal Lineage",
+    "districts": ["Srinagar", "Ganderbal", "Baramulla", "Anantnag"],
+    "historicalNote": "Closely tied to Kashmir's centuries-old Sufi heritage and urban craft quarters. Many Sofi households carry oral traditions linking their forebears to hospice circles, calligraphy, and fine shawl craftsmanship.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "ganai",
+    "name": "Ganai",
+    "aliases": ["Ganie", "Ganayi", "Gani", "Ganaie"],
+    "meaning": "Associated in Kashmiri tradition with 'Gani' (prosperous or well-endowed) and historically linked with scholarly, record-keeping, or agrarian roles.",
+    "lineage": "Agrarian & Record-Keeping Kram",
+    "districts": ["Anantnag", "Baramulla", "Pulwama", "Bandipora"],
+    "historicalNote": "One of the most recognizable Kashmiri surnames across both north and south valley districts. Oral histories describe Ganai ancestors as respected village arbiters, scribes, and custodians of orchards and paddy estates.",
+    "category": "Agrarian & Land"
+  },
+  {
+    "id": "sheikh",
+    "name": "Sheikh",
+    "aliases": ["Shaikh", "Shiekh", "Shaik", "Shekh"],
+    "meaning": "From the Arabic 'Shaykh', meaning elder, respected teacher, or head of a community or craft brotherhood.",
+    "lineage": "Community Elder & Civic Kram",
+    "districts": ["Srinagar", "Budgam", "Anantnag", "Baramulla"],
+    "historicalNote": "Carried widely across Kashmir's historic downtown mohallas and rural townships. Over generations, Sheikh families have been closely associated with civic leadership, education, and skilled local trades.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "malik",
+    "name": "Malik",
+    "aliases": ["Malick", "Malek", "Mallik", "Maliks"],
+    "meaning": "An honorific of Arabic origin meaning master, landlord, or guardian of a district's estates and mountain passes.",
+    "lineage": "Administrative & Pass-Guardian Clan",
+    "districts": ["Anantnag", "Kulgam", "Baramulla", "Shopian"],
+    "historicalNote": "Under Kashmir's Chak, Mughal, and later administrations, several Malik families served as hereditary guardians (Maliks) of mountain passes such as Pir Panjal and Banihal, maintaining vital trade and postal routes.",
+    "category": "Administrative"
+  },
+  {
+    "id": "khan",
+    "name": "Khan",
+    "aliases": ["Khaan", "Khann", "Khans"],
+    "meaning": "A historic title denoting chieftain, commander, or nobleman, introduced through Central Asian, Afghan, and Mughal eras.",
+    "lineage": "Martial & Administrative Lineage",
+    "districts": ["Srinagar", "Kupwara", "Baramulla", "Poonch"],
+    "historicalNote": "Found across the valley and bordering highlands, the Khan surname reflects centuries of cultural exchange between Kashmir, Central Asia, and the frontier regions. Many Khan households blended into Kashmiri language, architecture, and civic life.",
+    "category": "Tribal & Regional"
+  },
+  {
+    "id": "tantray",
+    "name": "Tantray",
+    "aliases": ["Tantry", "Tantrey", "Tantri", "Tantre"],
+    "meaning": "Linked in medieval chronicles to the 'Tantrins', a famed historical corps of Kashmir noted for military and civic organization.",
+    "lineage": "Historic Warrior & Agrarian Clan",
+    "districts": ["Kupwara", "Baramulla", "Bandipora", "Pulwama"],
+    "historicalNote": "Kalhana's Rajatarangini records the Tantrins as a decisive force in 10th-century Kashmir's politics. Over the centuries, Tantray households settled deeply across the valley's agrarian plains and foothills.",
+    "category": "Tribal & Regional"
+  },
+  {
+    "id": "magray",
+    "name": "Magray",
+    "aliases": ["Magrey", "Margrey", "Magre", "Magrai"],
+    "meaning": "Derived from the historic 'Magre' (or Margapala) clan, associated with wardens of mountain paths and chieftains of medieval Kashmir.",
+    "lineage": "Mountain Warden & Noble Clan",
+    "districts": ["Baramulla", "Budgam", "Kupwara", "Pulwama"],
+    "historicalNote": "The Magres were among the most influential aristocratic clans during the Shah Miri Sultanate, serving as governors and military commanders. Today the name endures across rural karewas and historic townships.",
+    "category": "Tribal & Regional"
+  },
+  {
+    "id": "parray",
+    "name": "Parray",
+    "aliases": ["Parrey", "Parey", "Paray", "Parai"],
+    "meaning": "Connected in oral lore to 'Par' (beyond or far side) or protective wardenship along rural boundaries and orchards.",
+    "lineage": "Agrarian & Orchardist Kram",
+    "districts": ["Bandipora", "Baramulla", "Pulwama", "Kulgam"],
+    "historicalNote": "Deeply rooted in north Kashmir and southern karewa villages, Parray families are celebrated for agricultural resilience, horticulture, and preserving oral Koshur storytelling traditions.",
+    "category": "Agrarian & Land"
+  },
+  {
+    "id": "reshi",
+    "name": "Reshi",
+    "aliases": ["Rishi", "Reshie", "Rishee", "Reshys"],
+    "meaning": "From 'Rishi', meaning sage, mystic, or ascetic devoted to compassion, ecological stewardship, and inner reflection.",
+    "lineage": "Rishi Order & Spiritual Heritage",
+    "districts": ["Budgam", "Anantnag", "Baramulla", "Srinagar"],
+    "historicalNote": "Directly echoing Kashmir's celebrated Rishi tradition exemplified by Nund Rishi (Sheikh-ul-Alam), this surname honors simplicity, hospitality, and deep reverence for forests, springs, and shared humanity.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "naik",
+    "name": "Naik",
+    "aliases": ["Nayak", "Naiek", "Nayek", "Naiks"],
+    "meaning": "Historically meaning leader, guide, or headman ('Nayaka'), entrusted with local administration and community mediation.",
+    "lineage": "Civic & Village Leadership Kram",
+    "districts": ["Anantnag", "Kulgam", "Baramulla", "Ramban"],
+    "historicalNote": "Naik families frequently held leadership roles in village panchayats and transit towns along the southern corridors connecting Kashmir to Chenab and Jammu. They are respected for diplomacy and civic service.",
+    "category": "Administrative"
+  },
+  {
+    "id": "baba",
+    "name": "Baba",
+    "aliases": ["Baaba", "Babas", "Baba-Kram"],
+    "meaning": "An affectionate and reverential honorific meaning father, elder, or spiritually grounded guide.",
+    "lineage": "Spiritual & Merchant Guild",
+    "districts": ["Srinagar", "Ganderbal", "Baramulla", "Anantnag"],
+    "historicalNote": "In Kashmir, Baba often marks households descended from revered elders or Sufi teachers who mentored local communities. Many Baba families in Srinagar's old city also nurtured literary and artisanal traditions.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "qadri",
+    "name": "Qadri",
+    "aliases": ["Qadiri", "Kadri", "Qadree", "Qaadri"],
+    "meaning": "Denotes spiritual affiliation with the Qadiriyya Sufi order, rooted in the legacy of Shaykh Abdul Qadir Gilani.",
+    "lineage": "Sufi Order & Scholarly Lineage",
+    "districts": ["Srinagar", "Baramulla", "Anantnag", "Budgam"],
+    "historicalNote": "Flourished in Kashmir alongside the arrival of Sufi scholars who emphasized ethics, poetry, and community charity. Qadri households have contributed educators, theologians, and calligraphers across the valley.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "zargar",
+    "name": "Zargar",
+    "aliases": ["Zarger", "Zaragar", "Zargars", "Zargur"],
+    "meaning": "From the Persian 'Zar' (gold) and 'Gar' (maker), signifying a master goldsmith and jeweler.",
+    "lineage": "Goldsmith & Metalcraft Guild",
+    "districts": ["Srinagar", "Anantnag", "Baramulla", "Pulwama"],
+    "historicalNote": "Historically anchored in Srinagar's storied Shehr-e-Khaas bazaars such as Zaina Kadal and Bohri Kadal. Zargar artisans shaped iconic Kashmiri ornaments including Dejhoor, Jhumka, and intricate silver filigree.",
+    "category": "Craft & Trade"
+  },
+  {
+    "id": "ahanger",
+    "name": "Ahanger",
+    "aliases": ["Ahangar", "Ahanger-Kram", "Ahangir", "Ahngar"],
+    "meaning": "From the Persian 'Ahan' (iron) and 'Gar' (smith), meaning master blacksmith and ironworker.",
+    "lineage": "Ironcraft & Foundry Guild",
+    "districts": ["Srinagar", "Budgam", "Anantnag", "Pulwama"],
+    "historicalNote": "Essential to Kashmir's agrarian and urban life for centuries, Ahanger craftsmen forged agricultural implements, architectural hardware, traditional samovar fittings, and fine ironwork prized across the valley.",
+    "category": "Craft & Trade"
+  },
+  {
+    "id": "hajam",
+    "name": "Hajam",
+    "aliases": ["Hajaam", "Hazam", "Hajjam", "Najjar-Hajam"],
+    "meaning": "Traditionally associated with skilled barber-surgeons and caretakers of village wellness and ceremonial rites.",
+    "lineage": "Traditional Healing & Service Guild",
+    "districts": ["Baramulla", "Anantnag", "Budgam", "Pulwama"],
+    "historicalNote": "In historical Kashmiri society, Hajam households were indispensable participants in community milestones—from births and weddings to everyday grooming and folk medicine—valued for discretion, wit, and warmth.",
+    "category": "Craft & Trade"
+  },
+  {
+    "id": "pandit",
+    "name": "Pandit",
+    "aliases": ["Pundit", "Pandita", "Pandith", "Pandits"],
+    "meaning": "From the Sanskrit 'Pandita', meaning learned scholar, thinker, or master of letters and philosophy.",
+    "lineage": "Scholarly & Literary Heritage",
+    "districts": ["Srinagar", "Anantnag", "Pulwama", "Baramulla"],
+    "historicalNote": "Reflects Kashmir's millennium-old reputation as Sharada Peeth—the seat of learning. Carried respectfully as a surname across both Kashmiri Pandit and Muslim households honoring scholarly ancestry.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "raina",
+    "name": "Raina",
+    "aliases": ["Rana", "Rayna", "Rainaa", "Rainas"],
+    "meaning": "Historically linked to 'Rajanaka' (royal courtier or chieftain), signifying administrative stature and noble counsel.",
+    "lineage": "Courtly & Administrative Kram",
+    "districts": ["Srinagar", "Anantnag", "Budgam", "Baramulla"],
+    "historicalNote": "Recorded in medieval Kashmiri chronicles as a distinguished title carried by ministers, commanders, and scholars. Raina families remained central to the valley's civic and literary life through successive eras.",
+    "category": "Administrative"
+  },
+  {
+    "id": "kaul",
+    "name": "Kaul",
+    "aliases": ["Koul", "Kaula", "Kawl", "Kauls"],
+    "meaning": "Associated with the Sanskrit 'Kula' (noble family or lineage) and Kashmir Shaivism's revered Kaula philosophical tradition.",
+    "lineage": "Philosophical & Scholarly Lineage",
+    "districts": ["Srinagar", "Anantnag", "Pulwama", "Baramulla"],
+    "historicalNote": "Deeply connected to Kashmir's intellectual and metaphysical heritage, including poets, jurists, and statesmen. Kaul (also widely spelled Koul) remains one of the most iconic Kashmiri Pandit surnames.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "tickoo",
+    "name": "Tickoo",
+    "aliases": ["Tiku", "Tikku", "Ticku", "Teeku"],
+    "meaning": "Traditionally linked to 'Tilaka' or 'Tika' (sacred mark of distinction), symbolizing honor, auspiciousness, or a prominent ancestor.",
+    "lineage": "Urban Scholarly & Civic Kram",
+    "districts": ["Srinagar", "Anantnag", "Baramulla", "Pulwama"],
+    "historicalNote": "A storied Kashmiri Pandit kram with strong historical ties to downtown Srinagar's heritage quarters. Tickoo families earned recognition in literature, medicine, administration, and fine arts.",
+    "category": "Administrative"
+  },
+  {
+    "id": "mattoo",
+    "name": "Mattoo",
+    "aliases": ["Matoo", "Matu", "Mattu", "Matoos"],
+    "meaning": "Traced in folk memory to early estate stewards and urban artisans; in Koshur lore it recalls a spirited, dignified household.",
+    "lineage": "Merchant & Civic Kram",
+    "districts": ["Srinagar", "Baramulla", "Anantnag", "Sopore"],
+    "historicalNote": "Shared across both Kashmiri Muslim and Pandit communities, the Mattoo name bridges urban trade quarters and academic life. Many Mattoo households trace roots to old Srinagar neighborhoods like Rajouri Kadal and Habba Kadal.",
+    "category": "Craft & Trade"
+  },
+  {
+    "id": "koul",
+    "name": "Koul",
+    "aliases": ["Kaul", "Kowle", "Kowal", "Kouls"],
+    "meaning": "Orthographic variant of 'Kaul', signifying noble clan lineage ('Kula') and deep roots in Kashmir's philosophical heritage.",
+    "lineage": "Scholarly & Administrative Kram",
+    "districts": ["Srinagar", "Anantnag", "Budgam", "Shopian"],
+    "historicalNote": "Widely used across Kashmiri Pandit families in both the valley and the diaspora. Koul households have played notable roles in education, diplomacy, classical music, and Kashmiri literature.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "razdan",
+    "name": "Razdan",
+    "aliases": ["Razdaan", "Rajdan", "Rajanaka", "Razdans"],
+    "meaning": "From the Persian 'Raz' (secret or state counsel) and 'Dan' (knower), signifying a trusted confidant and royal counselor.",
+    "lineage": "Royal Counsel & Diplomatic Kram",
+    "districts": ["Srinagar", "Anantnag", "Pulwama", "Baramulla"],
+    "historicalNote": "Derived in part from the ancient Kashmiri honorific 'Rajanaka' fused with courtly Persian phrasing. Razdan ancestors served as advisers, scribes, and scholars in Kashmir's historic courts.",
+    "category": "Administrative"
+  },
+  {
+    "id": "handoo",
+    "name": "Handoo",
+    "aliases": ["Handu", "Handtoo", "Handoos", "Hendoo"],
+    "meaning": "Associated in oral tradition with 'Handa' (vessel or measure) or river-bank settlements in the valley's historic heartland.",
+    "lineage": "Literary & Civic Kram",
+    "districts": ["Srinagar", "Anantnag", "Pulwama", "Baramulla"],
+    "historicalNote": "A distinguished Kashmiri Pandit surname with deep roots in Koshur folklore, scholarship, and public service. Handoo households have preserved centuries-old culinary, musical, and linguistic customs.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "dhar",
+    "name": "Dhar",
+    "aliases": ["Dar", "Dharr", "Dhaar", "Dhaer"],
+    "meaning": "Signifies 'stream', 'mountain crest', or 'bearer/pillar'—an enduring Kashmiri surname celebrating resilience and ancestral continuity.",
+    "lineage": "Noble & Administrative Lineage",
+    "districts": ["Srinagar", "Anantnag", "Baramulla", "Budgam"],
+    "historicalNote": "Historically prominent among Kashmiri Pandit statesmen, scholars, and administrators (and closely paired with the Dar spelling across Muslim families). Dhar lineages feature prominently in 18th- and 19th-century Kashmiri history.",
+    "category": "Administrative"
+  },
+  {
+    "id": "bakshi",
+    "name": "Bakshi",
+    "aliases": ["Bakhshi", "Bakshie", "Bukshi", "Bakhshis"],
+    "meaning": "From the Persian 'Bakhshi', denoting a paymaster, treasury officer, or senior military-administrative official.",
+    "lineage": "Treasury & State Administration",
+    "districts": ["Srinagar", "Anantnag", "Baramulla", "Jammu"],
+    "historicalNote": "Conferred during Mughal, Afghan, and Dogra periods on officials managing state disbursements and army accounts. Over generations, the title evolved into a respected hereditary surname across Kashmiri communities.",
+    "category": "Administrative"
+  },
+  {
+    "id": "geelani",
+    "name": "Geelani",
+    "aliases": ["Gilani", "Jilani", "Gillani", "Geelanie"],
+    "meaning": "Traces spiritual and ancestral roots to Gilan (in northern Iran) and the Sufi legacy of Shaykh Abdul Qadir Gilani.",
+    "lineage": "Syed & Spiritual Heritage",
+    "districts": ["Srinagar", "Baramulla", "Anantnag", "Budgam"],
+    "historicalNote": "Geelani households in Kashmir are widely associated with scholarship, religious leadership, and stewardship of historic Sufi shrines and libraries across the valley.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "bukhari",
+    "name": "Bukhari",
+    "aliases": ["Bokhari", "Bukhaari", "Bukharie", "Bukharis"],
+    "meaning": "Derived from the historic Silk Road city of Bukhara, carried by esteemed Syed and scholarly families who migrated to Kashmir.",
+    "lineage": "Silk Road Syed & Scholarly Lineage",
+    "districts": ["Srinagar", "Kupwara", "Baramulla", "Budgam"],
+    "historicalNote": "Beginning in the 14th century, scholars and mystics from Bukhara brought Persian poetry, theology, and architectural sensibilities to Kashmir, enriching the valley's cosmopolitan culture.",
+    "category": "Scholarly & Spiritual"
+  },
+  {
+    "id": "peerzada",
+    "name": "Peerzada",
+    "aliases": ["Pirzada", "Peerzda", "Peer-Zada", "Pirzaada"],
+    "meaning": "From Persian 'Pir' (spiritual master) and 'Zada' (descendant or son), literally meaning descendant of a revered saint or teacher.",
+    "lineage": "Custodian & Scholarly Lineage",
+    "districts": ["Srinagar", "Anantnag", "Kupwara", "Baramulla"],
+    "historicalNote": "Peerzada families have long served as custodians of local ziyarats (shrines), mediators of community disputes, and patrons of Kashmiri literary and spiritual traditions.",
+    "category": "Scholarly & Spiritual"
+  }
+]
